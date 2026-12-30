@@ -135,6 +135,7 @@ body, html {
     margin-right: auto;
     font-family: Inter;
     font-weight: 600;
+    line-height: inherit; /* the h1 tag has its own line-height; keep the div's */
 }
 
 .button {
